@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding Invitation</title>
+<meta name="theme-color" content="#5e1423">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- Reusable illustrations -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="lotus" viewBox="-50 -50 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="2">
+        <g id="pet"><ellipse cy="-27" rx="9" ry="21"/><ellipse cy="-27" rx="4" ry="14"/></g>
+        <use href="#pet" transform="rotate(45)"/><use href="#pet" transform="rotate(90)"/><use href="#pet" transform="rotate(135)"/>
+        <use href="#pet" transform="rotate(180)"/><use href="#pet" transform="rotate(225)"/><use href="#pet" transform="rotate(270)"/><use href="#pet" transform="rotate(315)"/>
+        <circle r="9" fill="currentColor"/><circle r="14"/>
+      </g>
+    </symbol>
+    <symbol id="mandap" viewBox="0 0 300 210">
+      <g style="fill:none;stroke-linecap:round">
+        <path d="M150 8 q14 14 0 30 q-14-16 0-30z" style="fill:var(--gold2)"/>
+        <path d="M70 74 Q150 -4 230 74" style="stroke:var(--gold);stroke-width:5"/>
+        <path d="M84 76 Q150 14 216 76" style="stroke:var(--red);stroke-width:3"/>
+        <path d="M44 72 Q150 66 256 72" style="stroke:#e8962a;stroke-width:8;stroke-dasharray:.1 10"/>
+        <path d="M60 86 Q105 126 150 86 Q195 126 240 86" style="stroke:#e8962a;stroke-width:7;stroke-dasharray:.1 9"/>
+        <path d="M60 86 Q105 112 150 86 Q195 112 240 86" style="stroke:var(--pink);stroke-width:5;stroke-dasharray:.1 9"/>
+        <g style="fill:var(--maroon);stroke:var(--gold);stroke-width:2.5">
+          <rect x="44" y="70" width="18" height="122" rx="3"/><rect x="238" y="70" width="18" height="122" rx="3"/>
+          <rect x="38" y="64" width="30" height="10" rx="3" style="fill:var(--gold)"/><rect x="232" y="64" width="30" height="10" rx="3" style="fill:var(--gold)"/>
+        </g>
+        <path d="M32 192h236v12H32zM48 184h204v8H48z" style="fill:var(--red);stroke:var(--gold);stroke-width:2.5"/>
+        <path d="M150 186 q-20-8-14-30 q6 10 8 4 q0-14 8-22 q6 16 14 28 q4 12-16 20z" style="fill:#e8962a;stroke:none"/>
+        <path d="M150 186 q-8-4-6-14 q6 4 6-6 q6 8 8 14 q0 6-8 6z" style="fill:#ffd36b;stroke:none"/>
+      </g>
+    </symbol>
+    <pattern id="marigold" width="26" height="46" patternUnits="userSpaceOnUse">
+      <path d="M13 0v14" stroke="#b98a2e" stroke-width="1.5"/>
+      <circle cx="13" cy="24" r="9" fill="#e8962a"/><circle cx="13" cy="24" r="5.5" fill="#f4b33a"/><circle cx="13" cy="24" r="2" fill="#a8281a"/>
+      <path d="M13 33l-3 10h6z" fill="#5c7a49"/>
+    </pattern>
+  </defs>
+</svg>
+
+<!-- SECTION 1: ROYAL DOOR OPENING -->
+<div class="gate" id="gate">
+  <div class="door l"><div class="inner"><svg><use href="#lotus"/></svg><svg><use href="#lotus"/></svg><svg><use href="#lotus"/></svg></div></div>
+  <div class="door r"><div class="inner"><svg><use href="#lotus"/></svg><svg><use href="#lotus"/></svg><svg><use href="#lotus"/></svg></div></div>
+  <svg class="toran" aria-hidden="true"><rect width="100%" height="100%" fill="url(#marigold)"/></svg>
+  <div class="gate-center">
+    <p class="small">Together with their families</p>
+    <h1 class="script"><span data-k="groom"></span><i>&amp;</i><span data-k="bride"></span></h1>
+    <p class="small">joyfully invite you to their wedding</p>
+    <button class="btn gold" id="openBtn">Open invitation</button>
+    <p class="hint">Tap to open your invitation</p>
+  </div>
+</div>
+
+<div class="top-ui">
+  <button class="icon-btn" id="musicBtn" aria-label="Toggle wedding music" aria-pressed="false">♪</button>
+  <button class="icon-btn" id="navBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+<nav class="menu" id="menu" aria-label="Sections">
+  <a href="#invite">Invitation</a><a href="#save">Save the date</a><a href="#couple">The couple</a><a href="#count">Countdown</a>
+  <a href="#events">Events</a><a href="#venues">Venues</a><a href="#rsvp">RSVP</a><a href="#family">Family</a><a href="#travel">Travel &amp; stay</a>
+</nav>
+
+<main class="wrap">
+
+<!-- SECTION 2: INVITATION -->
+<section id="invite" class="sec hero reveal">
+  <svg class="toran in-card" aria-hidden="true"><rect width="100%" height="100%" fill="url(#marigold)"/></svg>
+  <svg class="mandap"><use href="#mandap"/></svg>
+  <p class="small">With the blessings of Lord Ganesha</p>
+  <h2 class="script big"><span data-k="groom"></span></h2>
+  <span class="amp script">&amp;</span>
+  <h2 class="script big"><span data-k="bride"></span></h2>
+  <div class="divider"><svg><use href="#lotus"/></svg></div>
+  <p class="date-line"><span data-k="weekday"></span>, <span data-k="date"></span></p>
+  <p class="small"><span data-k="time"></span> onwards &nbsp;·&nbsp; <span data-k="venueName"></span></p>
+  <p class="msg">Two hearts, two families, one beautiful beginning. We would be honoured to have your presence and blessings as we begin our journey together.</p>
+</section>
+
+<!-- SECTION 3: SAVE THE DATE -->
+<section id="save" class="sec reveal">
+  <h2 class="script">Save the date</h2>
+  <p class="msg">Scratch the golden panel to reveal the day.</p>
+  <div class="scratch" id="scratch">
+    <div class="calendar">
+      <b data-k="monthYear"></b><strong data-k="day"></strong><em data-k="weekday"></em>
+    </div>
+    <canvas id="scratchCanvas" aria-hidden="true"></canvas>
+    <button class="btn ghost reveal-btn" id="revealBtn">Reveal date</button>
+  </div>
+  <div class="row">
+    <button class="btn gold" id="icsBtn">Save the date</button>
+    <a class="btn ghost" id="gcalBtn" target="_blank" rel="noopener">Google Calendar</a>
+  </div>
+</section>
+
+<!-- SECTION 4: MEET THE COUPLE -->
+<section id="couple" class="sec reveal">
+  <h2 class="script">Meet the couple</h2>
+  <div class="portraits">
+    <figure><div class="frame"><img data-ph="groom" alt="Groom portrait placeholder"></div><figcaption class="script" data-k="groom"></figcaption><p>With a heart full of dreams and a smile that lights up every room, Vivek is ready to begin his forever journey</p></figure>
+    <figure><div class="frame"><img data-ph="bride" alt="Bride portrait placeholder"></div><figcaption class="script" data-k="bride"></figcaption><p>Graceful, kind-hearted and full of life, Rijul brings warmth and happiness to every moment</p></figure>
+  </div>
+  <div class="frame wide"><img data-ph="couple" alt="Couple photograph placeholder"></div>
+  <p class="msg">Some stories are written in the stars. Two hearts found their way to each other, and now they're ready to begin their beautiful forever</p>
+</section>
+
+<!-- SECTION 5: COUNTDOWN -->
+<section id="count" class="sec dark reveal">
+  <h2 class="script">Counting the moments</h2>
+  <div class="count" id="countdown" role="timer" aria-live="off">
+    <div><b id="cd-d">00</b><span>Days</span></div><div><b id="cd-h">00</b><span>Hours</span></div>
+    <div><b id="cd-m">00</b><span>Minutes</span></div><div><b id="cd-s">00</b><span>Seconds</span></div>
+  </div>
+  <p class="small" id="cdNote">until we say “I do”</p>
+</section>
+
+<!-- SECTION 6: EVENTS TIMELINE -->
+<section id="events" class="sec reveal">
+  <h2 class="script">The wedding journey</h2>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- SECTION 7: VENUES -->
+<section id="venues" class="sec reveal">
+  <h2 class="script">Venues &amp; directions</h2>
+  <div id="venueList"></div>
+</section>
+
+<!-- SECTION 8: RSVP -->
+<section id="rsvp" class="sec reveal">
+  <h2 class="script">Will you join us?</h2>
+  <form id="rsvpForm" novalidate>
+    <label>Guest name<input name="name" autocomplete="name" placeholder="Your full name"><small class="err"></small></label>
+    <label>Contact number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number"><small class="err"></small></label>
+    <label>Number of guests attending<select name="guests"></select></label>
+    <fieldset><legend>Will you be joining us?</legend>
+      <div class="pills"><label class="pill"><input type="radio" name="attend" value="Yes" checked><span>Joyfully accepts</span></label>
+      <label class="pill"><input type="radio" name="attend" value="No"><span>Regretfully declines</span></label></div></fieldset>
+    <fieldset id="eventPick"><legend>Which events will you attend?</legend><div class="pills" id="eventChecks"></div><small class="err"></small></fieldset>
+    <button class="btn gold block" type="submit">Send my RSVP</button>
+  </form>
+  <div class="thanks-box" id="rsvpDone" hidden>
+    <svg><use href="#lotus"/></svg>
+    <h3 class="script" id="doneTitle"></h3><p id="doneText"></p>
+    <a class="btn ghost" id="waBtn" target="_blank" rel="noopener">Also send via WhatsApp</a>
+    <button class="btn ghost" id="editRsvp" type="button">Change my response</button>
+  </div>
+</section>
+
+<!-- SECTION 9: FAMILY -->
+<section id="family" class="sec reveal">
+  <div class="family-card">
+    <h2 class="script">With blessings</h2>
+    <p class="msg">With joy and gratitude, our families invite you to celebrate this auspicious occasion and bless the couple.</p>
+    <div id="familyList"></div>
+    <p class="msg">Your presence is the greatest gift.</p>
+  </div>
+</section>
+
+<!-- SECTION 10: TRAVEL -->
+<section id="travel" class="sec reveal">
+  <h2 class="script">Travel &amp; stay</h2>
+  <div id="travelList"></div>
+  <h3 class="script sub">Where to stay</h3>
+  <div id="hotelList"></div>
+</section>
+
+<!-- SECTION 11: THANK YOU -->
+<section id="thanks" class="sec hero end reveal">
+  <svg class="mandap"><use href="#mandap"/></svg>
+  <p class="small">With love and gratitude</p>
+  <h2 class="script big"><span data-k="groom"></span> <i>&amp;</i> <span data-k="bride"></span></h2>
+  <p class="date-line" data-k="dateFull"></p>
+  <div class="divider"><svg><use href="#lotus"/></svg></div>
+  <p class="msg">Thank you for being part of our story. Your love, blessings and presence will make our wedding truly unforgettable.</p>
+  <button class="btn ghost" id="topBtn">Back to the beginning</button>
+  <svg class="toran in-card bottom" aria-hidden="true"><rect width="100%" height="100%" fill="url(#marigold)"/></svg>
+</section>
+</main>
+
+<div class="petals" id="petals" aria-hidden="true"></div>
+<script src="script.js"></script>
+</body>
+</html>
